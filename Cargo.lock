@@ -252,7 +252,6 @@ dependencies = [
  "anchor-instruction-sysvar",
  "anchor-lang 0.32.1",
  "indexmap",
- "solana-program",
 ]
 
 [[package]]
